@@ -19,10 +19,10 @@
             <button class="nav-toggle">☰</button>
             <ul class="nav-links">
                 <li><a href="#about" class=" muted-text">About</a></li>
-                <li><a href="#services" class=" muted-text">Service</a></li>
-                <li><a href="" class=" muted-text">Projects</a></li>
-                <li><a href="" class=" muted-text">Testimonials</a></li>
-                <li><a href="" class=" muted-text">FAQ</a></li>
+                <li><a href="#service" class=" muted-text">Service</a></li>
+                <li><a href="#project" class=" muted-text">Projects</a></li>
+                <li><a href="#testimonial" class=" muted-text">Testimonials</a></li>
+                <li><a href="#faq" class=" muted-text">FAQ</a></li>
                 <button class="contact-btn lift-on-hover">Get in touch</button>
             </ul>
         </nav>
@@ -66,11 +66,11 @@
                 </ul>
             </div>
         </section>
-        <section class="services" id="services">
+        <section class="service" id="service">
             <p class="eyebrow">SERVICES</p>
             <h2>What we can build for you</h2>
-            <p class="muted-text services-lead">Three focused offerings, each with a clear scope and a fixed price.</p>
-            <div class="services-grid">
+            <p class="muted-text service-lead">Three focused offerings, each with a clear scope and a fixed price.</p>
+            <div class="service-grid">
                 <article class="service-card">
                     <div class="service-icon"><img src="./assets/icon/website-icon.svg" width="32" height="32" alt=""></div>
                     <h3>Business website</h3>
@@ -90,6 +90,101 @@
                     <p class="service-price">From $60/hour · flexible scope</p>
                 </article>  
             </div>
+        </section>
+        <section class="project" id="project">
+            <p class="eyebrow">PROJECTS</p>
+            <h2>Projects we've shipped lately</h2>
+            <p class="muted-text project-lead">A look at recent launches for restaurants, travel brands, and schools, and the results they delivered.</p>
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="./assets/images/olive&ash.jpg" alt="Hands holding a phone showing a food delivery page, with a restaurant menu open on a laptop beside it">
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-tag">
+                            <p>RESTAURANT</p>
+                        </div>
+                    <h3 class="project-name">Olive & Ash</h3>
+                    <p class="project-card-description muted-text">A booking-friendly website for a wood-fired neighbourhood restaurant, with an online menu and table reservations. Reservations through the site grew by 28% in the first two months.</p>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="./assets/images/wanderlytravels.jpg" alt="Hands holding a phone showing a food delivery page, with a restaurant menu open on a laptop beside it">
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-tag">
+                            <p>TRAVEL</p>
+                        </div>
+                    <h3 class="project-name">Wanderly Tours</h3>
+                    <p class="project-card-description muted-text">A tour-booking site for a small group-travel company, with trip pages, an itinerary planner, and secure checkout. Page load time dropped from five seconds to under two.</p>
+                    </div>
+                </article> 
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="./assets/images/brightpathacademy.jpg" alt="Hands holding a phone showing a food delivery page, with a restaurant menu open on a laptop beside it">
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-tag">
+                            <p>EDUCATION</p>
+                        </div>
+                    <h3 class="project-name">Brightpath Academy</h3>
+                    <p class="project-card-description muted-text">A course platform for an online tutoring school, with class schedules, student sign-up, and a parent dashboard. Enrollment inquiries doubled during the first term.</p>
+                    </div>
+                </article>   
+            </div>
+        </section>
+        <section class="testimonial" id="testimonial">
+            <p class="eyebrow">TESTIMONIALS</p>
+            <h2>Kind words from our clients</h2>
+            <p class="muted-text testimonial-lead">What the owners and managers we've worked with have to say.</p>
+            <div class="testimonial-grid" id="testimonial-grid">
+                
+            </div>
+        </section>
+        <section class="faq" id="faq">
+            <p class="eyebrow">FAQ</p>
+            <h2>Common questions</h2>
+            <div class="faq-list">
+                    <details class="faq-item">
+                    <summary>What do you need from me to get started?</summary>
+                    <p class="muted-text">Just a short brief about your business and goals, plus any logos, photos, or text you already have. We'll walk you through the rest in a kickoff call and tell you exactly what we need and when.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Who owns the website once it's finished?</summary>
+                    <p class="muted-text">You do. Once the final payment is made, the design, code, and content are yours, and we hand over everything you need to host or edit it elsewhere.</p>
+                </details>
+                    <details class="faq-item">
+                    <summary>Can you redesign my existing website?</summary>
+                    <p class="muted-text">Yes. We start by reviewing what's working and what isn't, then refresh the design and structure while keeping the content and search ranking you've already built.</p>
+                </details>
+                    <details class="faq-item">
+                    <summary>Will my site work well on phones?</summary>
+                    <p class="muted-text">Every site we build is designed for phones first, then scaled up for tablets and desktops. We test on real devices and follow accessibility guidelines, so it's easy to use for everyone.</p>
+                </details>
+            </div>
+        </section>
+        <section class="contact">
+            <p class="eyebrow">CONTACT US</p>
+            <h2>Let's build something together</h2>
+            <p class="muted-text contact-lead">Share a few details about your project, and we'll get back to you within two business days.</p>
+            <form class="contact-form" id="contact-form">
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="name">Full name</label>
+                        <input type="text" id="contact-form-name" placeholder="Alex Morgan" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="email">Email address</label>
+                        <input type="email" id="contact-form-email" placeholder="alex@yourbusiness.com" required>
+                    </div>
+                </div>
+                <div class="form-field">
+                    <label for="message">Project details</label>
+                    <textarea id="contact-form-message" rows="5" placeholder="Tell us about your business, what you'd like built, and when you'd like to launch." required></textarea>
+                </div>
+                <button type="submit" class="hero-btn btn-primary lift-on-hover">Send enquiry</button>
+            </form>
         </section>
     </main>
 </body>
