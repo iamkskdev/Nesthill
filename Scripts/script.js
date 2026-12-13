@@ -40,9 +40,6 @@ const contactFormmessage = document.querySelector('#contact-form-message')
 
 contactForm.addEventListener('submit', (e)=>{
     e.preventDefault()
-    // console.log(`Hey, ${contactFormName.value} thanks for choosing us, we will contact you on your email ${contactFormEmail.value} shortly :)`)
-    contactFormName.value =""
-    contactFormEmail.value = ""
-    contactFormmessage.value = ""
+    contactForm.reset()
 })
 
