@@ -2,6 +2,7 @@ import { testimonials } from "./Testimonial.js";
 const toggle = document.querySelector(".nav-toggle");
 const menu = document.querySelector(".nav-links");
 const testimonialGrid = document.querySelector('#testimonial-grid')
+document.addEventListener("touchstart", () => {}, { passive: true });
 
 toggle.addEventListener('click', ()=>{
     menu.classList.toggle('active');
