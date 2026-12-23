@@ -1,14 +1,14 @@
-# Northwind
+# Nesthill
 
-A mobile-first website for **Northwind**, a fictional web design studio. This is a concept project I'm building to practice responsive layouts, semantic HTML, and vanilla JavaScript.
+A mobile-first website for **Nesthill**, a fictional web design studio. This is a concept project I'm building to practice responsive layouts, semantic HTML, and vanilla JavaScript.
 
 > 🚧 **Almost done.** Everything is built except the footer and the toast notification.
 
-**Live preview:** https://iamkskdev.github.io/northwind/
+**Live preview:** https://iamkskdev.github.io/Nesthill/
 
 ## About this project
 
-Northwind is not a real company. The business, copy, statistics, and testimonials are all placeholder content so I can focus on design and code. The goal is a clean, accessible site that works well on phones first and scales up to desktop.
+Nesthill is not a real company. The business, copy, statistics, and testimonials are all placeholder content so I can focus on design and code. The goal is a clean, accessible site that works well on phones first and scales up to desktop.
 
 ## Built with
 
