@@ -6,7 +6,7 @@ export const testimonials = [
     featured: true,
     avatar: "./assets/images/avatars/lukas.jpg",
     avatarAlt: "Portrait of Marco Bellini",
-    text: "Northwind rebuilt our website in under a month, and online reservations jumped almost 30% in the first two months. They explained every step in plain language and met every deadline.",
+    text: "Nesthill rebuilt our website in under a month, and online reservations jumped almost 30% in the first two months. They explained every step in plain language and met every deadline.",
   },
   {
     id: 2,
