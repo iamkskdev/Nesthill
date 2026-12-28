@@ -225,27 +225,6 @@ section {
     background-color: var(--brand-hover-secondary);
 }
 
-.stats-list {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 2rem;
-    padding: 2.125rem;
-    border-top: 1px solid var(--border);
-}
-
-.stats-list dd {
-    font-size: 2rem;
-    font-weight: 700;
-    color: var(--brand);
-}
-
-.stats-list dd, .stats-list dt {
-    margin: 0;
-}
-
-
 /* ---------- About (phone) ---------- */
 
 .about {
@@ -756,24 +735,12 @@ section {
         max-width: 50rem;
         justify-content: center;
         padding-bottom: 4.5rem;
-        border-bottom: 1px solid var(--border);
         flex-direction: row;
     }
 
     .hero-btn {
         padding: 1.125rem 2.5rem;
     }
-
-    .stats-list {
-        gap: 30px;
-        border: 0;
-        margin: 0;
-    }
-
-    .stats-list dd {
-        font-size: 35px;
-        color: var(--brand);
-    }   
 
 
 /*About*/
