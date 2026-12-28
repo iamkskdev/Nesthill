@@ -18,7 +18,7 @@ Nesthill is not a real company. The business, copy, statistics, and testimonials
 ## What's done
 
 - [x] Responsive navbar, fixed to the top, with a hamburger menu on small screens
-- [x] Hero section with call-to-action buttons and a stats row
+- [x] Hero section with call-to-action buttons
 - [x] About section with image and text layout
 - [x] Services section
 - [x] Projects section
