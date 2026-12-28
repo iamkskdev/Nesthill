@@ -2,8 +2,6 @@
 
 A mobile-first website for **Nesthill**, a fictional web design studio. This is a concept project I'm building to practice responsive layouts, semantic HTML, and vanilla JavaScript.
 
-> 🚧 **Almost done.** Everything is built except the footer and the toast notification.
-
 **Live preview:** https://iamkskdev.github.io/Nesthill/
 
 ## About this project
@@ -13,7 +11,7 @@ Nesthill is not a real company. The business, copy, statistics, and testimonials
 ## Built with
 
 - HTML5 (semantic elements)
-- CSS3 (flexbox, grid, custom properties, `rem` units, `min-width` media queries)
+- CSS3 (flexbox, custom properties, `rem` units, `min-width` media queries)
 - JavaScript (ES modules)
 - [Source Sans 3](https://fonts.google.com/specimen/Source+Sans+3) via Google Fonts
 
@@ -30,10 +28,10 @@ Nesthill is not a real company. The business, copy, statistics, and testimonials
 - [x] Mobile-first CSS with a single desktop breakpoint at 768px
 - [x] Colors managed with CSS custom properties
 - [x] Hover animations on buttons
+- [x] Footer
 
 ## Roadmap
 
-- [ ] Footer
 - [ ] Toast notification (form feedback)
 - [ ] Accessibility pass: keyboard navigation, focus styles, and screen reader testing
 - [ ] Final responsive check on real devices
@@ -65,4 +63,3 @@ Nesthill is not a real company. The business, copy, statistics, and testimonials
 ## Credits
 
 - About section Photo by [Moe Magners](https://www.pexels.com/@moe-magners/) on [Pexels](https://www.pexels.com/photo/7495291/)
-- Font: Source Sans 3 (Google Fonts)
